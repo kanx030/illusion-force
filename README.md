@@ -1,7 +1,7 @@
 <p align="center"><img src="screens/hero_boss.jpg" alt="일루전 포스 - 리바이어던 보스전" width="100%"></p>
 
 <h1 align="center">일루전 포스 · ILLUSION FORCE</h1>
-<p align="center"><b>베타 1.0.8</b> · 윈도우 · 안드로이드 · 15개 언어 · 한국어 음성</p>
+<p align="center"><b>베타 1.0.9</b> · 윈도우 · 안드로이드 · 15개 언어 · 한국어 음성</p>
 
 <p align="center"><b>가로와 세로 스크롤을 오가는 오리지널 슈팅 게임</b><br>
 두 시험 비행사, 되풀이되는 세계, 그리고 깨어나지 않는 하늘의 이야기.</p>
@@ -27,9 +27,9 @@
 
 | 파일 | 기기 |
 |---|---|
-| `IllusionForce_Beta1.0.8_Unity_Win64.zip` | 윈도우 64비트 (유니티판, 기본) |
-| `IllusionForce_Beta1.0.8_Godot_Win64.zip` | 윈도우 64비트 (고닷판) |
-| `IllusionForce_Beta1.0.8_Android.apk` | 안드로이드 |
+| `IllusionForce_Beta1.0.9_Unity_Win64.zip` | 윈도우 64비트 (유니티판, 기본) |
+| `IllusionForce_Beta1.0.9_Godot_Win64.zip` | 윈도우 64비트 (고닷판) |
+| `IllusionForce_Beta1.0.9_Android.apk` | 안드로이드 |
 
 - **윈도우:** 압축을 풀고 `IllusionForce.exe`를 실행합니다.
 - **안드로이드:** 설치 파일(APK)을 설치합니다. 예전 시험판이 있으면 먼저 지운 뒤 설치하세요.
@@ -81,6 +81,10 @@
 
 <p align="center"><img src="screens/shipselect.jpg" width="80%" alt="기체 선택 화면과 조작 시연"></p>
 
+## 1.0.9에서 바뀐 점
+
+- **드물게 멈추던 문제 수정:** 난수가 아주 드물게 1이 되어 폭발 파편 등을 고를 때 오류가 나던 문제를 고쳤습니다 (유니티판·안드로이드·고닷판).
+
 ## 1.0.8에서 바뀐 점
 
 - **고닷판 존 B:** 도시 배경 색을 유니티판에 맞췄습니다. 남색 도시에 하늘색·자홍·흰색 옥상 조명 띠, 촘촘한 옅은 창문, 차선이 그려진 파란 고속도로, 남색 안개가 깔립니다.
@@ -105,7 +109,7 @@
 <details>
 <summary><b>English</b></summary>
 
-### ILLUSION FORCE — BETA 1.0.8
+### ILLUSION FORCE — BETA 1.0.9
 
 An original shoot 'em up that switches between horizontal and vertical scrolling. Two test pilots, a world caught in a loop, and a sky that refuses to wake up.
 
@@ -121,6 +125,8 @@ An original shoot 'em up that switches between horizontal and vertical scrolling
 - 3D ships and bosses, cinematic sequences and an oil-painted true-ending epilogue.
 - Korean voice acting, English operator voice, subtitles and menus in 15 languages, original soundtrack.
 - Keyboard, gamepad and touch, with a live controls demo on the ship-select screen. Options grouped into Graphics / Game / Sound / Controls / Other; keyboard and gamepad buttons can be remapped, and the Android touch buttons can be moved and resized.
+
+**What's new in 1.0.9:** a rare error fixed - the random number helper could return exactly 1.0, which made some random picks (explosion debris etc.) index past the end of their list (Unity, Android and Godot).
 
 **What's new in 1.0.8:** Godot version only: Zone B city recoloured to match the Unity version (navy city, cyan / magenta / white roof light strips, dense pale windows, a blue lane-marked highway, navy haze); Zone X cutscene reframed (larger base, the orbital ring as a large near-white arc, Earth mostly out of frame and dimmer, orange / white impact blasts). Unity / Android: version number only.
 
